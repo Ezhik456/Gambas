@@ -1,0 +1,19 @@
+# Gambas Form File 3.0
+
+{ Form Form
+  Move(0,0,175,85)
+  #Scaled = False
+  Resizable = False
+  { ButtonGen Button
+    Move(28,42,112,28)
+    Text = ("Generate")
+  }
+  { RetailKey TextBox
+    Move(56,7,112,28)
+    Text = ("XXX-XXXXXXX")
+  }
+  { Retail TextLabel
+    Move(7,14,56,21)
+    Text = ("Retail")
+  }
+}

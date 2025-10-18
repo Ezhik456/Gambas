@@ -1,0 +1,17 @@
+# Gambas Project File 3.0
+Startup=FMain
+Version=0.0.2
+Component=gb.image
+Component=gb.gui
+Component=gb.form
+TabSize=2
+Maintainer=egorzharkov
+Address=egorzharkov@egorairm1
+License=General Public License
+PackageName=win95keygen-0.0.2
+Packager=1
+Systems=fedora
+Menus=fedora:"Development/Debugger"
+Categories=fedora:"Debugger;Development"
+Groups=fedora:"Development/Tools"
+ExtraDependencies=fedora:"\t\t"
